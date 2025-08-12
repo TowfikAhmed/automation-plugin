@@ -1,0 +1,27 @@
+body {
+  width: 200px;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+button {
+  width: 150px;
+  margin: 5px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.group {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.group-title {
+  font-size: 14px;
+  font-weight: bold;
+  margin-top: 0;
+}
